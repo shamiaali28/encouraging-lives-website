@@ -483,15 +483,23 @@
       <div class="in">
         <div>
           <span class="tag night" style="color:var(--amber)"><i></i>Get in touch</span>
-          <h2 class="h2">Take the first step. <em>Talk to us.</em></h2>
-          <p class="lede">Call or email us, whoever you're asking for.</p>
+          <h2 class="h2">Take the first step. <em>We'll call you back.</em></h2>
+          <p class="lede">Leave your number and we'll ring you back, whoever you're asking for.</p>
         </div>
-        <div class="form">
-          <h3>Get in touch</h3>
-          <a class="fbtn" href="tel:01215142126">Call 0121 514 2126</a>
-          <a class="fbtn alt" href="mailto:info@encouraginglives.co.uk?subject=Enquiry%20from%20the%20website">Email us</a>
-          <p class="or">Making a referral? Email the person's details and support needs to <b>info@encouraginglives.co.uk</b></p>
-        </div>
+        <form class="form" id="callback">
+          <h3>Leave your number</h3>
+          <label for="nm">Your name</label><input id="nm" type="text" placeholder="First name" autocomplete="given-name">
+          <label for="ph">Phone number</label><input id="ph" type="tel" placeholder="07..." autocomplete="tel">
+          <button type="submit">Call me back</button>
+          <p class="or" id="formNote">Or call us now on <b>0121 514 2126</b></p>
+        </form>
+        <script>
+          /* Preview only: the form is not connected yet, so don't let anyone think it sent. */
+          document.getElementById('callback').addEventListener('submit', function (e) {
+            e.preventDefault();
+            document.getElementById('formNote').innerHTML = 'This is a preview, so the form isn\'t connected yet. Please call <b>0121 514 2126</b>.';
+          });
+        </script>
       </div>
       <div class="contact">
         <div><small>Call us</small><b>0121 514 2126</b></div>
