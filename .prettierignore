@@ -1,0 +1,10 @@
+# Ignore artifacts:
+build
+coverage
+
+# Ported 1:1 from the approved mockup; kept compact on purpose
+src/app/globals.css
+# Lockfile and build output
+bun.lock
+out
+.next

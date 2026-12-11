@@ -1,0 +1,6 @@
+# Not used yet. The preview is on GitHub Pages (.github/workflows/pages.yml).
+# At launch, a Netlify site linked to this repo builds the full app (with the
+# working call-back form) using these settings.
+[build]
+  command = "bun run build"
+  publish = ".next"
